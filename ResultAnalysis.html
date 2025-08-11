@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result Analysis</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Top Header Styling */
+        .page-header {
+            /* Changed to a green and light green mix gradient */
+            background: linear-gradient(to right, #6ab8b8, #4ade80);
+            padding: 1rem;
+            position: relative;
+            color: white;
+            /* Text color changed to white for visibility */
+            text-align: center;
+            /* Center the text */
+        }
+
+        .page-header h1 {
+            margin: 0;
+            font-size: 1.25rem;
+        }
+
+        .page-header .nav-icon {
+            position: absolute;
+            top: 50%;
+            right: 1.5rem;
+            transform: translateY(-50%);
+            width: 2rem;
+            height: 2rem;
+            background-color: rgba(255, 255, 255, 0.2);
+            /* Adjusted background for contrast */
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        .page-header .nav-icon svg {
+            fill: white;
+        }
+
+        /* Main Content Container */
+        .result-container {
+            max-width: 900px;
+            margin: 2rem auto;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        /* Table Header Styling */
+        .result-header {
+            background: linear-gradient(to right, #6ab8b8, #4ade80);
+            color: #ffffff;
+            font-size: 1.1rem;
+            font-weight: bold;
+        }
+
+        /* Table Styling */
+        .result-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .result-table th,
+        .result-table td {
+            padding: 0.75rem 1rem;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .result-table th {
+            font-weight: bold;
+        }
+
+        .result-table td {
+            color: #333;
+        }
+
+        .result-table tr:nth-child(even) {
+            background-color: #f4f8f4;
+            /* Light green background */
+        }
+
+        .result-table tr:nth-child(odd) {
+            background-color: #fcfcfc;
+            /* Light grey/white background */
+        }
+
+        /* Specific Cell Styling */
+        .result-table .results-cell {
+            font-weight: 500;
+        }
+
+        .result-table .download-cell {
+            text-align: right;
+        }
+
+        .result-table a {
+            color: #3498db;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .result-table a:hover {
+            text-decoration: underline;
+        }
+
+        /* 'New' Tag Styling */
+        .new-tag {
+            background-color: #e74c3c;
+            color: white;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            margin-left: 8px;
+            vertical-align: super;
+        }
+
+        /* Final section row styling */
+        .result-table .final-row {
+            background-color: #d1e7d1;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="page-header">
+        <h1>Result Analysis</h1>
+        <div class="nav-icon">
+            <a href="index.html" class="flex items-center space-x-2 text-green-600 hover:text-green-800">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+                    <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+                </svg>
+
+            </a>
+        </div>
+    </div>
+
+    <div class="result-container">
+        <table class="result-table">
+            <thead>
+                <tr class="result-header">
+                    <th style="width: 50px;">Sl no</th>
+                    <th>Results</th>
+                    <th style="width: 100px;"></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td class="results-cell">
+                        Highlights of Academic Results of Class XII(Science)-2022-23 <span class="new-tag">New</span>
+                    </td>
+                    <td class="download-cell">
+                        <a href="path/to/your/science_results.pdf" download>Download</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td class="results-cell">
+                        Highlights of Academic Results of Class XII(commerce)-2022-23 <span class="new-tag">New</span>
+                    </td>
+                    <td class="download-cell">
+                        <a href="path/to/your/commerce_results.pdf" download>Download</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td class="results-cell">
+                        Highlights of Academic Results of Class XII Humanities-2022-23 <span class="new-tag">New</span>
+                    </td>
+                    <td class="download-cell">
+                        <a href="path/to/your/humanities_results.pdf" download>Download</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td class="results-cell">
+                        Highlights of Academic Results of Class – X - 2022-23 <span class="new-tag">New</span>
+                    </td>
+                    <td class="download-cell">
+                        <a href="path/to/your/class10_results.pdf" download>Download</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td class="results-cell">
+                        Highlights of Academic Results of Class – VIII - 2022-23 <span class="new-tag">New</span>
+                    </td>
+                    <td class="download-cell">
+                        <a href="path/to/your/class8_results.pdf" download>Download</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td class="results-cell final-row">
+                        Know Our School
+                    </td>
+                    <td class="download-cell final-row">
+                        <a href="path/to/your/school_info.pdf" download>Download</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holiday List</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Top Header Styling */
+        .page-header {
+            background: linear-gradient(to right, #6ab8b8, #4ade80);
+            padding: 1rem;
+            position: relative;
+            color: white;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            margin: 0;
+            font-size: 1.25rem;
+        }
+
+        .page-header .nav-icon {
+            position: absolute;
+            top: 50%;
+            right: 1.5rem;
+            transform: translateY(-50%);
+            width: 2rem;
+            height: 2rem;
+            background-color: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        .page-header .nav-icon svg {
+            fill: white;
+        }
+
+        /* Main Content Container */
+        .holiday-container {
+            max-width: 900px;
+            margin: 2rem auto;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        /* Table Header Styling */
+        .holiday-header {
+            background: linear-gradient(to right, #6ab8b8, #4ade80);
+            color: #ffffff;
+            font-size: 1.1rem;
+            font-weight: bold;
+        }
+
+        /* Table Styling */
+        .holiday-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .holiday-table th,
+        .holiday-table td {
+            padding: 0.75rem 1rem;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .holiday-table th {
+            font-weight: bold;
+        }
+
+        .holiday-table td {
+            color: #333;
+        }
+
+        .holiday-table tr:nth-child(even) {
+            background-color: #f4f8f4;
+            /* Light green background */
+        }
+
+        .holiday-table tr:nth-child(odd) {
+            background-color: #fcfcfc;
+            /* Light grey/white background */
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="page-header">
+        <h1>HOLIDAY LIST</h1>
+        <div class="nav-icon">
+            <a href="index.html" class="flex items-center space-x-2 text-green-600 hover:text-green-800">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+                    <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+                </svg>
+
+            </a>
+        </div>
+    </div>
+
+    <div class="holiday-container">
+        <table class="holiday-table">
+            <thead>
+                <tr class="holiday-header">
+                    <th style="width: 50px;">Sl. No.</th>
+                    <th style="width: 150px;">Date</th>
+                    <th>Occasion</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>15 August 2025</td>
+                    <td>Independence Day</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>26 August 2025</td>
+                    <td>Raksha Bandhan</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>05 September 2025</td>
+                    <td>Teacher's Day</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>02 October 2025</td>
+                    <td>Gandhi Jayanti</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>21-25 October 2025</td>
+                    <td>Diwali Holidays</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>25 December 2025</td>
+                    <td>Christmas</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>01 January 2026</td>
+                    <td>New Year's Day</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>26 January 2026</td>
+                    <td>Republic Day</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+
+</html>

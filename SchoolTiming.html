@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Timings</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Top Header Styling */
+        .page-header {
+            background-color: #f8f8f8;
+            border-bottom: 2px solid #ccc;
+            padding: 1rem;
+            position: relative;
+        }
+
+        .page-header h1 {
+            margin: 0;
+            font-size: 1.25rem;
+            color: #333;
+        }
+
+        .page-header .nav-icon {
+            position: absolute;
+            top: 50%;
+            right: 1.5rem;
+            transform: translateY(-50%);
+            width: 2rem;
+            height: 2rem;
+            background-color: #6ab8b8;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        .page-header .nav-icon svg {
+            fill: white;
+        }
+
+        /* Main Content Container */
+        .timing-container {
+            max-width: 900px;
+            margin: 2rem auto;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        /* School Timing Header */
+        .timing-header {
+            background: linear-gradient(to right, #6ab8b8, #4ade80);
+            color: #ffffff;
+            text-align: center;
+            padding: 1rem;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        /* Timings Table Styling */
+        .timing-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .timing-table tr {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .timing-table tr:nth-child(even) {
+            background-color: #f4f8f4;
+            /* Light green background */
+        }
+
+        .timing-table td {
+            padding: 0.75rem 1.5rem;
+            color: #333;
+        }
+
+        .timing-table .time {
+            font-weight: bold;
+        }
+
+        .timing-table .note {
+            grid-column: span 2;
+            font-weight: bold;
+            font-style: italic;
+            padding: 1rem 1.5rem;
+            background-color: #f0f0f0;
+            color: #555;
+        }
+
+        /* Bottom Note Styling */
+        .footer-note {
+            padding: 1rem 1.5rem;
+            font-size: 0.9rem;
+            color: #555;
+            background-color: #f8f8f8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="page-header">
+        <h1>School Timings</h1>
+        <div class="nav-icon">
+            <a href="index.html" class="flex items-center space-x-2 text-green-600 hover:text-green-800">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+                    <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+                </svg>
+
+            </a>
+        </div>
+    </div>
+
+    <div class="timing-container">
+        <div class="timing-header">
+            SCHOOL TIMING
+        </div>
+
+        <table class="timing-table">
+            <tbody>
+                <tr>
+                    <td>L.K.G. TO STD II</td>
+                    <td class="time">08.00 a.m. to 12.30 p.m. <span style="font-weight: normal;">( Monday to
+                            Friday)</span></td>
+                </tr>
+                <tr>
+                    <td>STD III TO V</td>
+                    <td class="time">08.00 a.m. to 2.00 p.m. <span style="font-weight: normal;">( Monday to
+                            Friday)</span></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td class="time">08.0 a.m. to 12.30 p.m. <span style="font-weight: normal;">( Saturday)</span></td>
+                </tr>
+                <tr>
+                    <td>STD VI TO VIII</td>
+                    <td class="time">09.00 a.m. to 3.30 p.m. <span style="font-weight: normal;">( Monday to
+                            Saturday)</span></td>
+                </tr>
+                <tr>
+                    <td>STD IX TO XII</td>
+                    <td class="time">08.00 a.m. to 2.00 p.m. <span style="font-weight: normal;">( Monday to
+                            Saturday)</span></td>
+                </tr>
+                <tr>
+                    <td class="note" colspan="2">
+                        The gates shall remain closed during the morning and afternoon assembly. The school timing may
+                        be changed according to the season(summer winter and all)
+                    </td>
+                </tr>
+                <tr>
+                    <td>Doubt clearing classes (VI- XII)</td>
+                    <td class="time">After school hours <span style="font-weight: normal;">(on all working days)</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Regular games practise</td>
+                    <td class="time">03.30p.m. – 4.30 p.m. <span style="font-weight: normal;">( Monday to
+                            Saturday)</span></td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="footer-note">
+            (d) Office Timings : 10.00am to 5.00pm on all working days except the office holidays during the vacations.
+        </div>
+    </div>
+
+</body>
+
+</html>

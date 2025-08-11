@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registration Success</title>
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        text-align: center;
+        background: linear-gradient(135deg, #c2e9fb, #a1c4fd);
+        padding: 40px;
+    }
+    .card {
+        background: white;
+        max-width: 400px;
+        margin: auto;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+    h2 {
+        color: green;
+    }
+    .details {
+        text-align: left;
+        margin-top: 15px;
+    }
+    .details p {
+        margin: 5px 0;
+    }
+    .photo {
+        display: block;
+        margin: 10px auto;
+        border: 2px solid #ccc;
+        border-radius: 8px;
+        max-width: 150px;
+        max-height: 150px;
+        object-fit: cover;
+    }
+    .btn-container {
+        margin-top: 15px;
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+    .download-btn, .back-btn {
+        background: #4CAF50;
+        color: white;
+        padding: 10px 15px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 14px;
+        text-decoration: none;
+        display: inline-block;
+    }
+    .download-btn:hover, .back-btn:hover {
+        background: #45a049;
+    }
+    .back-btn {
+        background: #2196F3;
+    }
+    .back-btn:hover {
+        background: #1976D2;
+    }
+</style>
+</head>
+<body>
+
+<h2>✅ Registration Successful!</h2>
+<p>Here is your registration card:</p>
+
+<div class="card" id="cardArea">
+    <h3>Student Registration Card</h3>
+    <div class="details" id="studentDetails"></div>
+</div>
+
+<div class="btn-container">
+    <button class="download-btn" onclick="downloadCard()">📥 Download Card</button>
+    <a href="registration.html" class="back-btn">🔙 Back</a>
+</div>
+
+<!-- html2canvas library -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+<script>
+    const studentData = JSON.parse(localStorage.getItem("studentData"));
+
+    function generateRegistrationNumber() {
+        const year = new Date().getFullYear();
+        const randomDigits = Math.floor(1000 + Math.random() * 9000);
+        return `REG-${year}-${randomDigits}`;
+    }
+
+    if (studentData) {
+        const regNumber = generateRegistrationNumber();
+        document.getElementById("studentDetails").innerHTML = `
+            <p><strong>Name:</strong> ${studentData.name}</p>
+            <p><strong>Parent's Name:</strong> ${studentData.parent_name}</p>
+            <p><strong>Date of Birth:</strong> ${studentData.dob}</p>
+            <p><strong>Registration Number:</strong> ${regNumber}</p>
+            <img src="${studentData.photo}" alt="Student Photo" class="photo">
+        `;
+    } else {
+        document.getElementById("studentDetails").innerHTML = "<p>No data found.</p>";
+    }
+
+    function downloadCard() {
+        const card = document.getElementById("cardArea");
+        html2canvas(card).then(canvas => {
+            const link = document.createElement("a");
+            link.download = "registration_card.png";
+            link.href = canvas.toDataURL("image/png");
+            link.click();
+        });
+    }
+</script>
+
+</body>
+</html>

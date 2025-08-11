@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - DAV Public School Unit-VIII</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        line-height: 1.6;
+        background: #f4f4f4;
+    }
+    header {
+        background: linear-gradient(90deg, #006699, #00aacc);
+        color: white;
+        padding: 15px 0;
+        text-align: center;
+    }
+    header h1 {
+        margin: 0;
+        font-size: 28px;
+    }
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 20px;
+        background: white;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        border-radius: 0;
+        width: 100%;
+        max-width: none;
+    }
+    .school-image {
+        flex: 1 1 32%; /* reduced width from 40% → 32% (20% decrease) */
+        max-width: 32%;
+        border-radius: 8px;
+        transition: opacity 0.5s ease-in-out;
+    }
+   .content {
+    flex: 1 1 55%;
+    padding: 10px;
+    margin-right: 5%; /* ✅ Added right side space */
+}
+
+    h2 {
+        color: #333;
+        margin-top: 0;
+    }
+    strong {
+        color: #000;
+    }
+    p {
+        text-align: justify;
+        margin-bottom: 15px;
+    }
+    .btn-home {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        padding: 10px 20px;
+        background: #006699;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        transition: background 0.3s ease;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        z-index: 1000;
+    }
+    .btn-home:hover {
+        background: #004d66;
+    }
+    @media (max-width: 768px) {
+        .container {
+            flex-direction: column;
+        }
+        .school-image, .content {
+            max-width: 100%;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>About Us</h1>
+</header>
+
+<div class="container">
+    <img src="img2.jpg" alt="DAV Public School" class="school-image" id="schoolImage">
+
+    <div class="content">
+        <h2>School Profile</h2>
+        <p><strong>Dillip Varma Gyan Sarowar High School, Samhauta</strong><br>
+        <strong>Affiliation:</strong> [Bihar School Examination Board]<br>
+        <strong>Estd:</strong> 2000</p>
+
+        <p>
+            Founded in 2000, Dillip Varma Gyan Sarowar High School began as a modest institution with just 50 students and 5 teachers, driven by a vision to provide quality education to rural communities. Over the years, it has grown into one of the most respected schools in the region, now serving more than 1,000 students annually while maintaining a strong commitment to personalized and value-based education.
+        </p>
+
+        <p>
+            The school provides a <strong>safe, nurturing, and inspiring environment</strong> where students are encouraged to dream big and work hard. Guided by the motto <strong>Knowledge is Power</strong>, DVG High School offers a perfect balance of academic excellence, co-curricular engagement, and moral development.
+        </p>
+
+        <p>
+            Our campus features well-equipped laboratories for Physics, Chemistry, Biology, and Computer Science, a modern library, smart classrooms, a multipurpose hall, a basketball court, and lush green gardens. CCTV surveillance ensures the safety of every student. The Atal Tinkering Lab and English Language Lab empower students with creativity, innovation, and communication skills.
+        </p>
+
+        <p>
+            Teachers at DVG High School build close connections with students, fostering discipline, patriotism, and community service. Students actively participate in NCC, Scouts & Guides, Red Cross, sports, and cultural activities such as debates, music, drama, and science exhibitions.
+        </p>
+
+        <p>
+            Special attention is given to students preparing for competitive exams such as NTSE, Olympiads, and regional-level competitions. Remedial classes for academically weak students ensure no one is left behind, while summer camps help unlock hidden talents and confidence.
+        </p>
+
+        <p>
+            The school regularly conducts workshops, motivational talks, and teacher training programs to stay ahead in educational innovation. By embracing modern technology alongside traditional values, Dillip Varma Gyan Sarowar High School continues to prepare its students to face both national and global challenges with confidence and integrity.
+        </p>
+    </div>
+</div>
+
+<a href="index.html" class="btn-home">← Back to Home</a>
+
+<script>
+    const images = ["img2.jpg", "img3.jpg", "img5.jpg"]; // Add your image paths here
+    let index = 0;
+    const schoolImage = document.getElementById("schoolImage");
+
+    setInterval(() => {
+        index = (index + 1) % images.length;
+        schoolImage.style.opacity = 0;
+        setTimeout(() => {
+            schoolImage.src = images[index];
+            schoolImage.style.opacity = 1;
+        }, 500);
+    }, 3000);
+</script>
+
+</body>
+</html>

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,6 +12,7 @@
             margin: 0;
             padding: 0;
         }
+
         .gallery-header {
             background: linear-gradient(to right, #6ab8b8, #4ade80);
             color: white;
@@ -18,11 +20,13 @@
             padding: 1.5rem;
             position: relative;
         }
+
         .gallery-header h1 {
             margin: 0;
             font-size: 1.5rem;
             font-weight: 600;
         }
+
         .gallery-header .nav-icon {
             position: absolute;
             top: 50%;
@@ -37,17 +41,20 @@
             justify-content: center;
             cursor: pointer;
         }
+
         .gallery-header .nav-icon svg {
             fill: white;
         }
+
         .gallery-container {
             max-width: 1200px;
             margin: 2rem auto;
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
             gap: 1.5rem;
             padding: 0 1.5rem;
         }
+
         .gallery-item {
             background-color: white;
             border-radius: 8px;
@@ -57,6 +64,7 @@
             flex-direction: column;
             border-top: 5px solid #2980b9;
         }
+
         .gallery-item .item-content {
             display: flex;
             flex-direction: row;
@@ -64,32 +72,25 @@
             gap: 1rem;
             align-items: center;
         }
-        .gallery-item .item-content.full-width {
-            flex-direction: column;
-            align-items: flex-start;
-        }
-        .gallery-item .item-content.full-width img {
-            width: 100%;
-            height: auto;
-        }
+
         .gallery-item img {
-            width: 150px;
-            height: 100px;
+            width: 220px;
+            height: 160px;
             object-fit: cover;
             border-radius: 4px;
         }
+
         .gallery-item .text-container {
             flex-grow: 1;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
         }
+
         .gallery-item .text-container h2 {
-            font-size: 1rem;
+            font-size: 1.1rem;
             font-weight: 600;
             margin: 0 0 0.5rem 0;
             color: #333;
         }
+
         .gallery-item .view-more-btn {
             background-color: white;
             color: #2c3e50;
@@ -98,31 +99,24 @@
             padding: 0.5rem 1rem;
             text-align: center;
             text-decoration: none;
-            font-weight: 600;
+            font-weight: 500;
             display: inline-block;
             transition: all 0.3s ease;
             margin-top: 0.5rem;
             cursor: pointer;
+            font-size: 12px;
         }
+
         .gallery-item .view-more-btn:hover {
             background-color: #2c3e50;
             color: white;
         }
 
-        /* Adjustments for the screenshot style */
-        .gallery-item:nth-child(2),
-        .gallery-item:nth-child(4),
-        .gallery-item:nth-child(6) {
-            border-top-color: #4ade80;
+        .description-content {
+            display: none;
+            margin: 0 1rem 1rem;
         }
 
-        /* New styles for the description section */
-        .description-content {
-            padding: 1rem;
-            color: #555;
-            display: none; /* Initially hidden */
-            border-top: 1px solid #e0e0e0;
-        }
         .description-content.show {
             display: block;
         }
@@ -132,6 +126,7 @@
                 flex-direction: column;
                 align-items: flex-start;
             }
+
             .gallery-item img {
                 width: 100%;
                 height: auto;
@@ -139,121 +134,206 @@
         }
     </style>
 </head>
+
 <body>
 
-<div class="gallery-header">
-    <h1>Photo Gallery</h1>
-    <div class="nav-icon">
-
-        <a href="index.html" class="flex items-center space-x-2 text-green-600 hover:text-green-800">
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
-    <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/>
-  </svg>
-  
-</a>
-
-    
-        
+    <div class="gallery-header">
+        <h1>Photo Gallery</h1>
+        <div class="nav-icon">
+            <a href="index.html">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+                    <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+                </svg>
+            </a>
+        </div>
     </div>
-</div>
 
-<div class="gallery-container">
-    <div class="gallery-item">
-        <div class="item-content">
-            <img src="Teacher1 (2).jpg" alt="Students with a teacher">
-            <div class="text-container">
-                <h2>Title Here</h2>
-                <a class="view-more-btn" data-target="desc1">VIEW MORE...</a>
+    <div class="gallery-container">
+
+        <!-- Repeat for 12 items with unique IDs -->
+        <div class="gallery-item">
+            <div class="item-content">
+                <img src="AllTeachers.jpg" alt="Teachers group photo">
+                <div class="text-container">
+                    <h2>Our Dedicated Teaching Staff</h2>
+                    <a class="view-more-btn" data-target="desc1">VIEW MORE...</a>
+                </div>
+            </div>
+            <div id="desc1" class="description-content">
+                <p>A proud moment showcasing the dedicated faculty members...</p>
             </div>
         </div>
-        <div id="desc1" class="description-content">
-            <p>This is a detailed description of the event. Here you can put information about what happened, who was involved, and the significance of the moment. You can add as much text as you need.</p>
-        </div>
-    </div>
-    <div class="gallery-item">
-        <div class="item-content">
-            <img src="SonuSir.jpg" alt="3D Printer">
-            <div class="text-container">
-                <h2>3D PRINTER-2021-22</h2>
-                <a class="view-more-btn" data-target="desc2">VIEW MORE...</a>
-            </div>
-        </div>
-        <div id="desc2" class="description-content">
-            <p>A detailed look at our school's 3D printer and the projects students worked on in the 2021-22 academic year. This initiative helps students learn about technology and engineering.</p>
-        </div>
-    </div>
-    <div class="gallery-item">
-        <div class="item-content">
-            <img src="https://via.placeholder.com/150" alt="Ambedkar Jayanti Banner">
-            <div class="text-container">
-                <h2>Ambedkar Jayanti-2023</h2>
-                <a class="view-more-btn" data-target="desc3">VIEW MORE...</a>
-            </div>
-        </div>
-        <div id="desc3" class="description-content">
-            <p>Our school celebrated Ambedkar Jayanti in 2023 with a special assembly and various cultural programs to honor the contributions of Dr. B. R. Ambedkar.</p>
-        </div>
-    </div>
-    <div class="gallery-item">
-        <div class="item-content">
-            <img src="https://via.placeholder.com/150" alt="Annual Science Project Display">
-            <div class="text-container">
-                <h2>ANNUAL SCIENCE PROJECT DISPLAY-2022</h2>
-                <a class="view-more-btn" data-target="desc4">VIEW MORE...</a>
-            </div>
-        </div>
-        <div id="desc4" class="description-content">
-            <p>Highlights from our 2022 Annual Science Project Display, featuring innovative projects and experiments from students across all grades. The theme for this year was "Sustainable Future."</p>
-        </div>
-    </div>
-    <div class="gallery-item">
-        <div class="item-content">
-            <img src="https://via.placeholder.com/150" alt="Students on a podium">
-            <div class="text-container">
-                <h2>Title Here</h2>
-                <a class="view-more-btn" data-target="desc5">VIEW MORE...</a>
-            </div>
-        </div>
-        <div id="desc5" class="description-content">
-            <p>This is a detailed description of the event. Here you can put information about what happened, who was involved, and the significance of the moment. You can add as much text as you need.</p>
-        </div>
-    </div>
-    <div class="gallery-item">
-        <div class="item-content">
-            <img src="https://via.placeholder.com/150" alt="Annual Sports Event">
-            <div class="text-container">
-                <h2>ANNUAL SPORTS STD III TO V 2024-25</h2>
-                <a class="view-more-btn" data-target="desc6">VIEW MORE...</a>
-            </div>
-        </div>
-        <div id="desc6" class="description-content">
-            <p>Recap of the Annual Sports event for students in grades III to V during the 2024-25 academic year. The event included various track and field competitions and team sports.</p>
-        </div>
-    </div>
-</div>
 
-<script>
-    document.addEventListener('DOMContentLoaded', function() {
-        // Get all the "VIEW MORE" buttons
-        const buttons = document.querySelectorAll('.view-more-btn');
+        <div class="gallery-item">
+            <div class="item-content">
+                <img src="Puja.jpg" alt="Annual Cultural Event">
+                <div class="text-container">
+                    <h2>Annual Cultural Event & Felicitation 2024</h2>
+                    <a class="view-more-btn" data-target="desc2">VIEW MORE...</a>
+                </div>
+            </div>
+            <div id="desc2" class="description-content">
+                <p>A grand celebration at Dillip Varma Gyan Sarowar High School...</p>
+            </div>
+        </div>
 
-        // Loop through each button and add a click event listener
-        buttons.forEach(button => {
-            button.addEventListener('click', function(event) {
-                event.preventDefault(); // Prevent default link behavior
+        <div class="gallery-item">
+            <div class="item-content">
+                <img src="droga.jpg" alt="Police Felicitation">
+                <div class="text-container">
+                    <h2>Felicitation Ceremony for Police Service</h2>
+                    <a class="view-more-btn" data-target="desc3">VIEW MORE...</a>
+                </div>
+            </div>
+            <div id="desc3" class="description-content">
+                <p>Special felicitation event honoring the courage...</p>
+            </div>
+        </div>
 
-                // Get the ID of the target description from the data-target attribute
-                const targetId = this.getAttribute('data-target');
-                const description = document.getElementById(targetId);
+        <div class="gallery-item">
+            <div class="item-content">
+                <img src="bpsc.jpg" alt="MLA & BPSC Teacher Felicitation">
+                <div class="text-container">
+                    <h2>MLA & BPSC Teacher Felicitation</h2>
+                    <a class="view-more-btn" data-target="desc4">VIEW MORE...</a>
+                </div>
+            </div>
+            <div id="desc4" class="description-content">
+                <p>A proud moment with our MLA and a distinguished BPSC-qualified teacher...</p>
+            </div>
+        </div>
 
-                // Toggle the 'show' class to display or hide the description
-                if (description) {
-                    description.classList.toggle('show');
-                }
+        <!-- Placeholder for additional images -->
+        <div class="gallery-item">
+            <div class="item-content">
+                <img src="photo5.jpg" alt="Photo 5">
+                <div class="text-container">
+                    <h2>Event Title 5</h2>
+                    <a class="view-more-btn" data-target="desc5">VIEW MORE...</a>
+                </div>
+            </div>
+            <div id="desc5" class="description-content">
+                <p>Description for event/photo 5...</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <div class="item-content">
+                <img src="photo6.jpg" alt="Photo 6">
+                <div class="text-container">
+                    <h2>Event Title 6</h2>
+                    <a class="view-more-btn" data-target="desc6">VIEW MORE...</a>
+                </div>
+            </div>
+            <div id="desc6" class="description-content">
+                <p>Description for event/photo 6...</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <div class="item-content">
+                <img src="photo7.jpg" alt="Photo 7">
+                <div class="text-container">
+                    <h2>Event Title 7</h2>
+                    <a class="view-more-btn" data-target="desc7">VIEW MORE...</a>
+                </div>
+            </div>
+            <div id="desc7" class="description-content">
+                <p>Description for event/photo 7...</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <div class="item-content">
+                <img src="photo8.jpg" alt="Photo 8">
+                <div class="text-container">
+                    <h2>Event Title 8</h2>
+                    <a class="view-more-btn" data-target="desc8">VIEW MORE...</a>
+                </div>
+            </div>
+            <div id="desc8" class="description-content">
+                <p>Description for event/photo 8...</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <div class="item-content">
+                <img src="photo9.jpg" alt="Photo 9">
+                <div class="text-container">
+                    <h2>Event Title 9</h2>
+                    <a class="view-more-btn" data-target="desc9">VIEW MORE...</a>
+                </div>
+            </div>
+            <div id="desc9" class="description-content">
+                <p>Description for event/photo 9...</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <div class="item-content">
+                <img src="photo10.jpg" alt="Photo 10">
+                <div class="text-container">
+                    <h2>Event Title 10</h2>
+                    <a class="view-more-btn" data-target="desc10">VIEW MORE...</a>
+                </div>
+            </div>
+            <div id="desc10" class="description-content">
+                <p>Description for event/photo 10...</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <div class="item-content">
+                <img src="photo11.jpg" alt="Photo 11">
+                <div class="text-container">
+                    <h2>Event Title 11</h2>
+                    <a class="view-more-btn" data-target="desc11">VIEW MORE...</a>
+                </div>
+            </div>
+            <div id="desc11" class="description-content">
+                <p>Description for event/photo 11...</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <div class="item-content">
+                <img src="photo12.jpg" alt="Photo 12">
+                <div class="text-container">
+                    <h2>Event Title 12</h2>
+                    <a class="view-more-btn" data-target="desc12">VIEW MORE...</a>
+                </div>
+            </div>
+            <div id="desc12" class="description-content">
+                <p>Description for event/photo 12...</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const buttons = document.querySelectorAll(".view-more-btn");
+
+            buttons.forEach(function (button) {
+                button.addEventListener("click", function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute("data-target");
+                    const targetContent = document.getElementById(targetId);
+
+                    // Hide all descriptions first
+                    document.querySelectorAll(".description-content").forEach(function (desc) {
+                        if (desc.id !== targetId) {
+                            desc.classList.remove("show");
+                        }
+                    });
+
+                    // Toggle clicked one
+                    targetContent.classList.toggle("show");
+                });
             });
         });
-    });
-</script>
+    </script>
 
 </body>
 </html>
+ 
